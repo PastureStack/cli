@@ -105,7 +105,7 @@ jobs:
             "$DAPPER_IMAGE" \
             version -m /work/evidence/product/pasturestack \
             > evidence/product-go-version.txt
-          grep -Fx '/work/evidence/product/pasturestack: go1.27.3' evidence/product-go-version.txt
+          grep -Fx '/work/evidence/product/pasturestack: go1.27.4' evidence/product-go-version.txt
           docker run --rm --entrypoint go "$DAPPER_IMAGE" \
             version -m /usr/bin/docker > evidence/docker-cli-go-version.txt
           grep -Fx '/usr/bin/docker: go1.26.10' evidence/docker-cli-go-version.txt
