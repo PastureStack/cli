@@ -3,6 +3,7 @@
 !bin/pasturestack
 !ubuntu-apt.lock
 !ubuntu-security-packages.lock
+!ubuntu-current-security.lock
 !scripts/
 !scripts/install-ubuntu-security-updates
 !LICENSE
