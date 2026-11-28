@@ -108,7 +108,7 @@ jobs:
           grep -Fx '/work/evidence/product/pasturestack: go1.27.4' evidence/product-go-version.txt
           docker run --rm --entrypoint go "$DAPPER_IMAGE" \
             version -m /usr/bin/docker > evidence/docker-cli-go-version.txt
-          grep -Fx '/usr/bin/docker: go1.26.10' evidence/docker-cli-go-version.txt
+          grep -Fx '/usr/bin/docker: go1.27.4' evidence/docker-cli-go-version.txt
 
       - name: Build and smoke-test runtime image
         shell: bash
@@ -176,6 +176,7 @@ jobs:
             --output /work/evidence/runtime-image-security.json "$RUNTIME_IMAGE"
 
           grep -F $'build\tCGO_ENABLED=0' evidence/product-go-version.txt >/dev/null
+          bash scripts/check-builder-header-boundary "$DAPPER_IMAGE" > evidence/dapper-header-boundary.json
           if grep -Eq '^linux-(image|modules)([-:]|[[:space:]])' evidence/dapper-dpkg.tsv; then
             printf 'Unexpected Linux kernel runtime package in Dapper image\n' >&2
             exit 1
