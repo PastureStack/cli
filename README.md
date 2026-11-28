@@ -8,7 +8,7 @@ PastureStack is an independent community effort to preserve, audit, and moderniz
 
 ## Project status
 
-Published CLI [`0.6.21`](https://github.com/PastureStack/cli/releases/tag/v0.6.21) is maintained from the latest reviewed upstream `v1.6` branch. It uses Go 1.27.4, the checksum-pinned official Docker 29.9.2 builder input, Go Modules with a checked-in vendor lock, and reproducible archives. Runtime packaging uses a digest-pinned Ubuntu 26.04 base, the `20261015T000000Z` signed Ubuntu snapshot and a non-root user. It is CI-qualified, not a published registry image. The maintained command name is `pasturestack`.
+Published CLI [`0.6.21`](https://github.com/PastureStack/cli/releases/tag/v0.6.21) is maintained from the latest reviewed upstream `v1.6` branch. It uses Go 1.27.4, the checksum-pinned official Docker 29.10.1 builder input, Go Modules with a checked-in vendor lock, and reproducible archives. Runtime packaging uses a digest-pinned Ubuntu 26.04 base, the `20261015T000000Z` signed Ubuntu snapshot and a non-root user. It is CI-qualified, not a published registry image. The maintained command name is `pasturestack`.
 
 The immutable, non-prerelease archives were produced from signed, normally merged source [`84a4522ce0dc364ad28dafdd6406ab92f8272162`](https://github.com/PastureStack/cli/commit/84a4522ce0dc364ad28dafdd6406ab92f8272162), after the complete [exact-main release gate](https://github.com/PastureStack/cli/actions/runs/39960028324). All 26 assets were anonymously downloaded and matched their recorded bytes and SHA-256. Later documentation commits are not a different producer and do not rebuild or overwrite these assets.
 
